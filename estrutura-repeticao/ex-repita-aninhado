@@ -1,0 +1,34 @@
+algoritmo 
+declare 
+ item, quant, valor, totalDia, totalCli numerico
+ resp, cli literal 
+repita 
+ repita 
+  escreva "Qual o primeiro item:"
+  leia item
+  escreva "Qual a quantidade:"
+  leia quant 
+  se item = 1 entao 
+  inicio 
+   valor <- quant * 10 
+  fim 
+  senao se item = 2 entao 
+  inicio 
+   valor <- quant * 20
+  fim 
+  senao se item = 3 entao 
+  inicio 
+   valor <- quant * 30 
+  fim 
+  totalCli <- totalCli + valor 
+  escreva "Tem mais algum item? (N/S)"
+  leia resp 
+  ate resp = "N"   
+  escreva "O valor da compra foi:", totalCli
+  totalDia <- totalCli + totalDia 
+  totalCli <- 0 
+  escreva "Tem mais cliente?"
+  leia cli 
+  ate cli = "N"
+  escreva "O valor total do dia foi:", totalDia
+fim_algoritmo 
