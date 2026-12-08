@@ -45,7 +45,7 @@ cod, id, cont, eng, comp, adm, idEng, idAdm, idComp, somaEng, somaAdm, somaComp,
          fim
       fim
  cont <- cont + 1
- ate cont = 3
+ ate cont = 500
 //media 
 mediaEng <- somaEng / eng 
 mediaAdm <- somaAdm / adm 
